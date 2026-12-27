@@ -1,2 +1,4 @@
 # Terms of service
--Terms of service-
+1.
+2.
+3. 
