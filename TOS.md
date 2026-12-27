@@ -1,2 +1,2 @@
-# discord-bot
+# Terms of service
 -Terms of service-
