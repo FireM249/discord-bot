@@ -1,2 +1,2 @@
 # discord-bot
-abcde
+-Terms of service-
